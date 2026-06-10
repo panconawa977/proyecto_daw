@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Proyecto DAW - Dashboard de Monitoreo -->
+    <!-- Autor: estudiante -->
+    <!-- Fecha: 2026 -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Monitoreo | Empresa de Ciberseguridad</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <header>
+            <img src="favicon.svg" alt="Icono de seguridad" width="80">
+            <h1>Dashboard de Monitoreo</h1>
+            <p>Estado de servidores en tiempo real</p>
+        </header>
+
+        <main>
+
+            <section class="tarjeta">
+                <h2>Estado de Servidores</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>IP</th>
+                            <th>Nombre</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>192.168.1.10</td>
+                            <td>Servidor Web</td>
+                            <td><strong class="online">Online</strong></td>
+                        </tr>
+                        <tr>
+                            <td>192.168.1.20</td>
+                            <td>Base de Datos</td>
+                            <td><mark>Crítico</mark></td>
+                        </tr>
+                        <tr>
+                            <td>192.168.1.30</td>
+                            <td>Servidor de Respaldo</td>
+                            <td><strong class="offline">Offline</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="tarjeta">
+                <h2>Alertas Recientes</h2>
+
+                <ul>
+                    <li>Intento de acceso sospechoso detectado.</li>
+                    <li>Uso elevado de CPU en Base de Datos.</li>
+                    <li>Servidor de Respaldo desconectado.</li>
+                </ul>
+            </section>
+
+            <section class="tarjeta">
+                <h2>Política de Seguridad</h2>
+
+                <blockquote cite="https://www.cisa.gov/secure-our-world">
+                    La seguridad informática requiere monitoreo constante, control de accesos y respuesta rápida ante incidentes.
+                </blockquote>
+            </section>
+
+            <button type="button">DESCARGAR</button>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

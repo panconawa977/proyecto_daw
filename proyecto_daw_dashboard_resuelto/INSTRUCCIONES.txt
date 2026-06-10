@@ -1,0 +1,15 @@
+INSTRUCCIONES
+
+1. Instala Visual Studio Code.
+2. Crea una carpeta llamada proyecto_daw_dashboard.
+3. Copia dentro los archivos:
+   - index.html
+   - style.css
+   - favicon.svg
+4. Abre index.html en Google Chrome.
+5. Para editar, abre la carpeta con Visual Studio Code.
+
+Cambios fáciles para la evaluación:
+1. Cambia el nombre de un servidor.
+2. Agrega una alerta nueva dentro de la lista <ul>.
+3. Cambia el color del botón en style.css.
